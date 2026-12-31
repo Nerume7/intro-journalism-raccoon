@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="racFavClip">
+      <circle cx="50" cy="58" r="35"/>
+    </clipPath>
+  </defs>
+  <rect width="100" height="100" rx="24" fill="#16191f"/>
+  <!-- Soft Slate Indigo Badge Circle Behind -->
+  <circle cx="50" cy="58" r="35" fill="#647cd6" fill-opacity="0.18"/>
+  <!-- Lower Body / Shoulders Clipped Cleanly Inside the Circle (Exact Fox/Owl Twin Grammar) -->
+  <g clip-path="url(#racFavClip)">
+    <path d="M22 96 C25 77, 38 72, 50 72 C62 72, 75 77, 78 96 Z" fill="#626f84" stroke="#181c24" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M36 74 C38 89, 44 95, 50 95 C56 95, 62 89, 64 74 Z" fill="#eef2f8" stroke="#181c24" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M44 79 L50 84 L56 79" stroke="#626f84" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Crisp Badge Circle Rim -->
+  <circle cx="50" cy="58" r="35" fill="none" stroke="#7c93e8" stroke-opacity="0.40" stroke-width="2"/>
+  <!-- Bold-Outlined Rounded-Pointed Cartoon Raccoon Ears (Popping Outside the Circle!) -->
+  <path d="M23 47 C19 36, 18 22, 23 18 C28 15, 39 22, 44 31 Z" fill="#7c899e" stroke="#181c24" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M25.5 41 C23.5 34, 23 25, 25.5 23 C28.5 21.5, 35 26, 39 32.5 Z" fill="#eef2f8"/>
+  <path d="M27.5 39 C26.2 34.5, 26.2 28.5, 28 27.5 C30 26.5, 34 29.5, 36.5 33.5 Z" fill="#323a48"/>
+  <path d="M77 47 C81 36, 82 22, 77 18 C72 15, 61 22, 56 31 Z" fill="#7c899e" stroke="#181c24" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M74.5 41 C76.5 34, 77 25, 74.5 23 C71.5 21.5, 65 26, 61 32.5 Z" fill="#eef2f8"/>
+  <path d="M72.5 39 C73.8 34.5, 73.8 28.5, 72 27.5 C70 26.5, 66 29.5, 63.5 33.5 Z" fill="#323a48"/>
+  <!-- Sculpted Cartoon Raccoon Head with Crisp Cheek Tufts -->
+  <path d="M50 28 C67 28, 78 37, 79 51 L83 56 L78 60 C74 71, 63 77, 50 78 C37 77, 26 71, 22 60 L17 56 L21 51 C22 37, 33 28, 50 28 Z" fill="#8b98ad" stroke="#181c24" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Iconic Raccoon Forehead Center Stripe -->
+  <path d="M46 28.5 Q50 28 54 28.5 L52 46 Q50 48 48 46 Z" fill="#303846"/>
+  <!-- Crisp Cream/White Cheek & Muzzle Fur Base -->
+  <path d="M21 55 C23 68, 35 77, 50 77 C65 77, 77 68, 79 55 C74 52, 66 53, 61 57 C57 59, 54 55, 50 55 C46 55, 43 59, 39 57 C34 53, 26 52, 21 55 Z" fill="#f5f7fb"/>
+  <!-- Iconic Dark Charcoal Raccoon Bandit Mask -->
+  <path d="M21.5 48 C24 40, 35 39, 43.5 44 C46.5 45.8, 47.5 51.5, 44.5 55 C40 59.5, 29 59.5, 23 55 Z" fill="#282f3c"/>
+  <path d="M78.5 48 C76 40, 65 39, 56.5 44 C53.5 45.8, 52.5 51.5, 55.5 55 C60 59.5, 71 59.5, 77 55 Z" fill="#282f3c"/>
+  <!-- Crisp White Eyebrow Accents Above Bandit Mask -->
+  <path d="M28 42.5 Q35 38.5 42 41.5" stroke="#f5f7fb" stroke-width="2.1" fill="none" stroke-linecap="round"/>
+  <path d="M72 42.5 Q65 38.5 58 41.5" stroke="#f5f7fb" stroke-width="2.1" fill="none" stroke-linecap="round"/>
+  <!-- Re-stroke Lower Jaw Outline Crisp -->
+  <path d="M22 60 C26 71, 37 77, 50 78 C63 77, 74 71, 78 60" fill="none" stroke="#181c24" stroke-width="3" stroke-linecap="round"/>
+  <!-- Medium Smart Fox/Owl-Twin Cartoon Eyes (Bright Pop Inside Bandit Mask!) -->
+  <circle cx="37.5" cy="50.5" r="5.6" fill="#ffffff"/>
+  <circle cx="62.5" cy="50.5" r="5.6" fill="#ffffff"/>
+  <circle cx="38" cy="50.5" r="4.1" fill="#141820"/>
+  <circle cx="62" cy="50.5" r="4.1" fill="#141820"/>
+  <circle cx="39.5" cy="48.9" r="1.6" fill="#ffffff"/>
+  <circle cx="63.5" cy="48.9" r="1.6" fill="#ffffff"/>
+  <!-- Subtle Warm Cheeks (Same Restraint as Fox & Owl!) -->
+  <ellipse cx="29" cy="62" rx="4.2" ry="2.2" fill="#e5989b" opacity="0.45"/>
+  <ellipse cx="71" cy="62" rx="4.2" ry="2.2" fill="#e5989b" opacity="0.45"/>
+  <!-- Cute Dark Button Nose + Friendly Smart Smile -->
+  <ellipse cx="50" cy="60.5" rx="4.5" ry="3.2" fill="#181c24"/>
+  <ellipse cx="48.8" cy="59.4" rx="1.4" ry="0.7" fill="#ffffff" opacity="0.65"/>
+  <path d="M44.5 66.2 Q50 70.6 55.5 66.2" stroke="#181c24" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+</svg>

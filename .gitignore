@@ -1,0 +1,17 @@
+# Deployment & Environment Secrets
+.vercel
+.env
+.env.local
+.env.*.local
+
+# Local Runtime & Personal Progress State
+progress.json
+node_modules/
+*.log
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
